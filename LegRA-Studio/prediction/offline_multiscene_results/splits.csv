@@ -1,0 +1,13 @@
+record,role,first_tick,stop_tick,n,first_origin,last_origin
+staircase_scene_1,train,0,10000,9795,200,9994
+staircase_scene_1,val,10000,13500,3295,10200,13494
+staircase_scene_2,train,0,16728,16703,20,16722
+staircase_scene_2,val,16728,20911,4158,16748,20905
+mountain,train,0,18822,18797,20,18816
+mountain,val,18822,23528,4681,18842,23522
+rose_garden,train,0,17340,17315,20,17334
+rose_garden,val,17340,21676,4311,17360,21670
+botanical,train,0,25082,25057,20,25076
+botanical,val,25082,31353,6246,25102,31347
+upstairs1,train,0,1794,1769,20,1788
+upstairs1,val,1794,2243,424,1814,2237
